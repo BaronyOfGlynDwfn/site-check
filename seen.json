@@ -1093,6 +1093,7 @@
   "d2188ae68dcd0da48d6ce6251af0c25423327690154315464ae2081e289b6744",
   "d271fd71cbf1baa722ce352199343ddb5e4de4b4d8e23923dcbc4f51c4285cee",
   "d27d9d61509cd42e8a4c496ece546899dbf90b784300b06780074aa8e552ed75",
+  "d285f905357609a4ae86e3f289937cdd9ac0e1128506f3e82b7d29a239f9608d",
   "d363ba651db30ec8ffeabf5780aaa42c8386ac6cd4d946765e360c17298873e0",
   "d38474301b0861f60dd9d0baa2e4cdf6e7ae2296ae2328cadf9a67effafc9995",
   "d395f2171bbf7946a92bba818e078655ee9f203c461a813b0966cf520b0a6114",
@@ -1445,6 +1446,7 @@
   "plugin/jetpack/13.4",
   "plugin/jetpack/13.8",
   "plugin/jetpack/13.9.1",
+  "plugin/jetpack/16.1.2/let someone run their own code on the server, which amounts to taking over the site",
   "plugin/jetpack/16.1.3",
   "plugin/jetpack/16.3",
   "plugin/jetpack/2.9.3",
@@ -1676,6 +1678,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-11-28T09:45:34.421Z",
- "updated": "2026-11-28T10:03:35.445Z"
+ "cveSince": "2026-11-28T21:37:03.495Z",
+ "updated": "2026-11-28T21:38:39.851Z"
 }
