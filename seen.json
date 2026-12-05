@@ -793,6 +793,7 @@
   "CVE-2026-131769",
   "CVE-2026-131770",
   "CVE-2026-13390",
+  "CVE-2026-136046",
   "CVE-2026-136048",
   "CVE-2026-14355",
   "CVE-2026-15353",
@@ -1522,6 +1523,7 @@
   "plugin/the-events-calendar/6.18.4/let someone do things their account shouldn't be allowed to do",
   "plugin/the-events-calendar/6.18.4/let someone run their own code on the server, which amounts to taking over the site",
   "plugin/the-events-calendar/6.18.5/let someone do things their account shouldn't be allowed to do",
+  "plugin/the-events-calendar/6.18.5/let someone plant harmful code in pages that visitors then load",
   "plugin/the-events-calendar/6.2.8.1",
   "plugin/the-events-calendar/6.2.9",
   "plugin/the-events-calendar/6.3.1",
@@ -1680,6 +1682,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-05T10:25:21.379Z",
- "updated": "2026-12-05T10:27:20.892Z"
+ "cveSince": "2026-12-05T20:38:11.627Z",
+ "updated": "2026-12-05T21:49:39.695Z"
 }
