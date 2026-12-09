@@ -389,6 +389,7 @@
   "85f4b5e6209f57f04ea6d9f192cc386177ef41f8fc5941e446d7ba3487d776d4",
   "861c42a54d27fa7991b12e68623e1ab84e3a834a0d5ffdc8e501a69d4b2a713b",
   "87c12e5ceef3a0d2e252d1b91f29f71e530225e0746f3866c382d07c0cc29226",
+  "8824e493bcc7081083ae447fa5859d96137571526360df872a6e44deb7e785a7",
   "88f55693c720a18a4e5a551ba6a9c128c905ebe667643ba0f6110b54013453d8",
   "892221b5fa26f39d187add862565c5b62773dff8dfdd9f026693e78f492171b9",
   "89309fea2f1ddf80efb56a12645cda066a5841cf4f4e839412e6bb99afc59463",
@@ -796,6 +797,7 @@
   "CVE-2026-13390",
   "CVE-2026-136046",
   "CVE-2026-136048",
+  "CVE-2026-140996",
   "CVE-2026-14355",
   "CVE-2026-144015",
   "CVE-2026-144023",
@@ -1152,6 +1154,7 @@
   "e52df0e09a48b69fe84dbc912ed1fabee8553e4ebdb43a35d469b30ff7caa0a7",
   "e559500f8d2cb03aeb627b5305290a9d31cb118ea4da35680db285ffc10b0c0a",
   "e569d72e1898bcba4070ca7c8c12037ff102aabb90ee18945534308bae032a4e",
+  "e5a05b298da72a0e2a73bdc637a53a3dcf97ebaf78abcfe1f0d28e061ed4727d",
   "e668b8d27bf50201f643ac699ec1cd56ae188427aeed902adcc3da43b05dbd4d",
   "e68302ed99524f2a42d35ae8cf1b9b475db83d7d686c3ba6f942747f6640c39e",
   "e769011f073f35d050c127ff6d2b0c8d4608aadf8b2f2a5cf6887766ce46c16f",
@@ -1615,6 +1618,7 @@
   "plugin/wordpress-seo/27.2",
   "plugin/wordpress-seo/28.1",
   "plugin/wordpress-seo/28.9/cause a security problem",
+  "plugin/wordpress-seo/28.9/let an attacker trick a logged-in administrator into making changes by getting them to click a link",
   "plugin/wordpress-seo/3.2.5",
   "plugin/wordpress-seo/3.3.0",
   "plugin/wordpress-seo/3.3.2",
@@ -1688,6 +1692,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-09T00:33:31.539Z",
- "updated": "2026-12-09T00:36:52.267Z"
+ "cveSince": "2026-12-09T14:32:49.834Z",
+ "updated": "2026-12-09T14:34:45.188Z"
 }
