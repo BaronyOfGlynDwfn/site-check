@@ -798,6 +798,7 @@
   "CVE-2026-13390",
   "CVE-2026-136046",
   "CVE-2026-136048",
+  "CVE-2026-137611",
   "CVE-2026-140996",
   "CVE-2026-14355",
   "CVE-2026-144015",
@@ -1185,6 +1186,7 @@
   "eca203138e9c84d94be7681696473b8a218ae8d01705e54a2dd9de930a8292ff",
   "ecf06a33e44e5b50e96c9188450b1005a6b455cac9ba0f0e43720c38b53668d9",
   "ecf77c270f08481cc31b01b75af3df93fd0842f766b6b2683947b1f07a8f9158",
+  "ed2fa2080a97c73aebf6f2b440d5d3a4ba481c8b6d5fca97a518b5a2804499f5",
   "ed4aaeda07a811fcfcdc0143a0db76ffa1060ebcdd367a399cb17c415135dc90",
   "ed688b283613471f388355d8da3d1a9615ba5c449ceaaa4fca7a115f0968fd92",
   "ed84aef478ced2f825b2a090c6bcd52351666315c0781cabeb3f5428b23a17c7",
@@ -1559,6 +1561,7 @@
   "plugin/themeisle-companion/2.10.45",
   "plugin/themeisle-companion/2.6.4",
   "plugin/themeisle-companion/3.0.1",
+  "plugin/themeisle-companion/3.0.13/cause a security problem",
   "plugin/themeisle-companion/3.0.14/let someone plant harmful code in pages that visitors then load",
   "plugin/themeisle-companion/3.0.2",
   "plugin/themeisle-companion/3.0.3",
@@ -1693,6 +1696,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-10T16:34:45.201Z",
- "updated": "2026-12-10T16:40:59.676Z"
+ "cveSince": "2026-12-11T17:45:16.799Z",
+ "updated": "2026-12-11T17:54:43.549Z"
 }
