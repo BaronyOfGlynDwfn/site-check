@@ -852,6 +852,7 @@
   "CVE-2026-74991",
   "CVE-2026-7568",
   "CVE-2026-76549",
+  "CVE-2026-76575",
   "CVE-2026-7792",
   "CVE-2026-78006",
   "CVE-2026-78159",
@@ -1223,6 +1224,7 @@
   "f737592a58a7033a0d02a8ee5559e46041b1d6810220d1032b6267e9b2e2f144",
   "f7cab440484afccb765fe209ce7b57dbe2c51b14b9f12ea34d96b331adc8fe13",
   "f8317b02bf0e12b3de26c299d230c908011ccea68fd6994481e14fb96c5621c5",
+  "f835e39f181ff2806716a144706cc590ce095a5cfd8ff92d18801a2e0d80b42b",
   "f851f41bfdb71ae3310d9594d3ae3b720c9aa9585d1b1f438b1aada3a12b10ec",
   "f8ab5cc24ac4d37bd76489ef10093d4ada3e4d6332ddacbac003882b72e8deae",
   "f922c5e50e677f649f7758bfdd62f10cd94e830c8e6281dae295cf78b21f7829",
@@ -1461,6 +1463,7 @@
   "plugin/jetpack/16.1.2/let someone run their own code on the server, which amounts to taking over the site",
   "plugin/jetpack/16.1.3",
   "plugin/jetpack/16.3",
+  "plugin/jetpack/16.3/let someone plant harmful code in pages that visitors then load",
   "plugin/jetpack/2.9.3",
   "plugin/jetpack/3.4.3",
   "plugin/jetpack/3.5.3",
@@ -1696,6 +1699,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-11T17:45:16.799Z",
- "updated": "2026-12-11T17:54:43.549Z"
+ "cveSince": "2026-12-12T16:17:57.470Z",
+ "updated": "2026-12-12T16:44:55.384Z"
 }
