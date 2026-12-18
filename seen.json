@@ -773,6 +773,8 @@
   "CVE-2026-121154",
   "CVE-2026-121155",
   "CVE-2026-12127",
+  "CVE-2026-121845",
+  "CVE-2026-121846",
   "CVE-2026-12255",
   "CVE-2026-123464",
   "CVE-2026-123469",
@@ -1026,6 +1028,7 @@
   "b397b2a851967ae7e1117421414f7ef6159b73832bc38ab87b3adb6a50799ea4",
   "b39e85989505091073245d83e5c9d92a9ebe2b955f53fadd83c63b62373b88cf",
   "b3a705b74391d5f42b891be67985b5a3df01d41bcdb615d3f19bc5af183b18cf",
+  "b3df68b15a650cd7285ad2b604187c7d9a80d6aaa8a86eb2f37308c174b5393e",
   "b40e509e3eef34096f11645b71ca77d9d88691784be050047abdd652cd14268f",
   "b512b45e8e8654e2e0ade9287a4994333b0dfd8b9ef2725a60f31294028b099d",
   "b556941275f3d63c1f68966af6c35f5e9e70ceada084533ee620241cfce0bc06",
@@ -1097,6 +1100,7 @@
   "c836bdf4c6495f64d929e0219d9ec3028f1bfe411eb8d0702eb720707d7a4c91",
   "c9c9e938ba168a517e3065d664f8f2fa89e08c1c3f8ccaf04cab17451ff58094",
   "c9f67e5eadc4369a09a16d49272dd369a81de336066febd4322bd661c919ab73",
+  "ca43de7530f8ba03337d50649f3f13e40332734224cc8696e6c94933a86fcd5a",
   "caac49163f23be03ddc4351ce4ca1f08143b87a11b7a94f5c78e1adb8d814752",
   "cad577b70090f9b435b90c0e5dfb247d4036983fa2114a673fdabb0b1c521adb",
   "cb1d77d83774be372f8690a0dc6c571803539fc1982333ff902bd9ef3ae88993",
@@ -1689,7 +1693,9 @@
   "plugin/wpforms-lite/2.0.2.1",
   "plugin/wpforms-lite/2.0.2.2",
   "plugin/wpforms-lite/2.0.3.1",
+  "plugin/wpforms-lite/2.0.5.1/cause a security problem",
   "plugin/wpforms-lite/2.0.5.1/let someone plant harmful code in pages that visitors then load",
+  "plugin/wpforms-lite/2.0.5.1/let someone see information that should be private",
   "plugin/wpforms-lite/2.0.5.2/let someone run their own code on the server, which amounts to taking over the site",
   "plugin/wpforms-lite/?",
   "theme/hestia/3.1.3",
@@ -1723,6 +1729,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-17T18:50:39.348Z",
- "updated": "2026-12-17T18:53:54.822Z"
+ "cveSince": "2026-12-18T07:51:30.738Z",
+ "updated": "2026-12-18T07:56:43.507Z"
 }
