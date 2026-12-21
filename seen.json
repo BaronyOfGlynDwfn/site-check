@@ -862,6 +862,8 @@
   "CVE-2026-151112",
   "CVE-2026-151113",
   "CVE-2026-152401",
+  "CVE-2026-152402",
+  "CVE-2026-152403",
   "CVE-2026-15353",
   "CVE-2026-15425",
   "CVE-2026-15782",
@@ -1492,6 +1494,7 @@
   "plugin/content-control/2.6.2",
   "plugin/content-control/2.6.5",
   "plugin/content-control/2.7.5/let someone do things their account shouldn't be allowed to do",
+  "plugin/content-control/2.7.5/let someone see information that should be private",
   "plugin/duplicate-page/3.4",
   "plugin/duplicate-page/4.4.3",
   "plugin/elementor/1.8.0",
@@ -1796,6 +1799,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-21T08:33:01.980Z",
- "updated": "2026-12-21T08:40:35.258Z"
+ "cveSince": "2026-12-21T21:54:06.606Z",
+ "updated": "2026-12-21T21:58:59.682Z"
 }
