@@ -785,6 +785,7 @@
   "CVE-2026-109618",
   "CVE-2026-109619",
   "CVE-2026-109878",
+  "CVE-2026-109881",
   "CVE-2026-109883",
   "CVE-2026-109884",
   "CVE-2026-110762",
@@ -867,6 +868,7 @@
   "CVE-2026-152403",
   "CVE-2026-15353",
   "CVE-2026-15425",
+  "CVE-2026-157135",
   "CVE-2026-15782",
   "CVE-2026-16583",
   "CVE-2026-17543",
@@ -1552,6 +1554,7 @@
   "plugin/elementor/4.3.6/let someone plant harmful code in pages that visitors then load",
   "plugin/elementor/4.4.0/let someone plant harmful code in pages that visitors then load",
   "plugin/elementor/4.4.1/cause a security problem",
+  "plugin/elementor/4.4.4/let someone plant harmful code in pages that visitors then load",
   "plugin/jetpack/1.1.3",
   "plugin/jetpack/12.1.1",
   "plugin/jetpack/12.7",
@@ -1802,6 +1805,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-27T08:19:55.930Z",
- "updated": "2026-12-27T08:32:51.068Z"
+ "cveSince": "2026-12-27T18:36:46.016Z",
+ "updated": "2026-12-27T18:45:57.575Z"
 }
