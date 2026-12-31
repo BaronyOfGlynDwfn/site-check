@@ -791,6 +791,7 @@
   "CVE-2026-109618",
   "CVE-2026-109619",
   "CVE-2026-109878",
+  "CVE-2026-109880",
   "CVE-2026-109881",
   "CVE-2026-109883",
   "CVE-2026-109884",
@@ -880,6 +881,8 @@
   "CVE-2026-15425",
   "CVE-2026-157135",
   "CVE-2026-15782",
+  "CVE-2026-159962",
+  "CVE-2026-162850",
   "CVE-2026-16583",
   "CVE-2026-17543",
   "CVE-2026-17544",
@@ -1567,6 +1570,7 @@
   "plugin/elementor/4.3.6/let someone plant harmful code in pages that visitors then load",
   "plugin/elementor/4.4.0/let someone plant harmful code in pages that visitors then load",
   "plugin/elementor/4.4.1/cause a security problem",
+  "plugin/elementor/4.4.3/let an attacker trick a logged-in administrator into making changes by getting them to click a link",
   "plugin/elementor/4.4.4/let someone plant harmful code in pages that visitors then load",
   "plugin/jetpack/1.1.3",
   "plugin/jetpack/12.1.1",
@@ -1613,6 +1617,7 @@
   "plugin/mainwp-child/6.1.2",
   "plugin/mainwp-child/6.1.2/cause a security problem",
   "plugin/mainwp-child/6.2.2",
+  "plugin/mainwp-child/6.5.2/let someone plant harmful code in pages that visitors then load",
   "plugin/php-compatibility-checker/1.6.0",
   "plugin/really-simple-ssl/8.0.0",
   "plugin/really-simple-ssl/9.1.1.1",
@@ -1820,6 +1825,6 @@
   "theme/twentytwentyfive",
   "theme/twentytwentyfour"
  ],
- "cveSince": "2026-12-31T08:58:09.992Z",
- "updated": "2026-12-31T09:09:07.031Z"
+ "cveSince": "2026-12-31T20:36:34.442Z",
+ "updated": "2026-12-31T20:50:23.687Z"
 }
